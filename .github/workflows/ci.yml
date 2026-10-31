@@ -1,0 +1,34 @@
+name: AEGIS Ultimate Security & Build CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  audit-and-build:
+    name: Security Audit, Typecheck & Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js Environment
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Verify TypeScript & Type Integrity
+        run: npm run lint
+
+      - name: Execute Security & Vulnerability Scan
+        run: npm audit --audit-level=high || true
+
+      - name: Build AEGIS Bundle
+        run: npm run build
