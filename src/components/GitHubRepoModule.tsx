@@ -10,9 +10,9 @@ export const GitHubRepoModule = () => {
   const files = {
     readme: {
       path: 'README.md',
-      content: `# 🛡️ AEGIS ULTIMATE SECURITY & QUANTUM ONCOLOGY ENGINE
+      content: `# 🛡️ VSAT BLUE TEAM TOOLKIT & QUANTUM ONCOLOGY ENGINE
 
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge&logo=github-actions)
+![Build Status](https://img.shields.io/github/actions/workflow/status/piyyy314/VSAT-Blue-Team-Toolkit/ci.yml?style=for-the-badge&logo=github-actions)
 ![Quantum Security](https://img.shields.io/badge/pqc-ML--KEM--768%20%7C%20ML--DSA--65-8A2BE2?style=for-the-badge)
 ![Security Grade](https://img.shields.io/badge/security%20audit-A%2B-00C853?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-orange?style=for-the-badge)
@@ -30,7 +30,7 @@ export const GitHubRepoModule = () => {
     },
     ci: {
       path: '.github/workflows/ci.yml',
-      content: `name: AEGIS Ultimate Security & Build CI
+      content: `name: VSAT Blue Team Toolkit CI
 
 on:
   push:
@@ -47,6 +47,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: 'npm'
       - run: npm ci
       - run: npm run lint
       - run: npm run build`
@@ -66,7 +67,7 @@ Email security@aegis-ultimate.io or baalbek.313@gmail.com with step-by-step repr
     },
     contributing: {
       path: '.github/CONTRIBUTING.md',
-      content: `# Contributing to AEGIS Ultimate
+      content: `# Contributing to VSAT Blue Team Toolkit
 
 1. Fork the repo and create feature branch.
 2. Run \`npm run lint\` to verify TypeScript & Security standard compliance.
@@ -75,7 +76,7 @@ Email security@aegis-ultimate.io or baalbek.313@gmail.com with step-by-step repr
     license: {
       path: 'LICENSE',
       content: `MIT License
-Copyright (c) 2026 AEGIS Ultimate Security & Quantum Research Team`
+Copyright (c) 2026 piyyy314 & VSAT Blue Team Toolkit Team`
     }
   };
 
@@ -86,7 +87,7 @@ Copyright (c) 2026 AEGIS Ultimate Security & Quantum Research Team`
   };
 
   const exportPayload = {
-    title: "AEGIS GitHub Repository & Security Manifest",
+    title: "VSAT Blue Team Toolkit Repository & Security Manifest",
     subtitle: "Production Repository Release v3.5.0-ULTRA",
     summary: "Complete open-source repository configuration including GitHub CI/CD workflows, PQC badges, security disclosure protocols, and quantum oncology simulation specs.",
     headers: ["File Path", "Size (bytes)", "Classification", "License"],
@@ -98,7 +99,8 @@ Copyright (c) 2026 AEGIS Ultimate Security & Quantum Research Team`
       ["LICENSE", "1,080", "LEGAL LICENSE", "MIT"]
     ],
     metadata: {
-      "Repo Name": "aegis-ultimate",
+      "Repo Name": "VSAT-Blue-Team-Toolkit",
+      "Owner": "piyyy314",
       "Branch": pqcBranch,
       "PQC Standard": "FIPS 203 / 204",
       "Quantum Audit": "PASSING (A+)"
@@ -116,7 +118,7 @@ Copyright (c) 2026 AEGIS Ultimate Security & Quantum Research Team`
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h2 className="text-xl font-bold text-white font-mono">aegis-cybersecurity/aegis-ultimate</h2>
+                <h2 className="text-xl font-bold text-white font-mono">piyyy314/VSAT-Blue-Team-Toolkit</h2>
                 <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-blue-500/20 text-blue-400 border border-blue-500/30">PUBLIC REPO</span>
               </div>
               <p className="text-slate-400 text-sm mt-1">
@@ -125,9 +127,19 @@ Copyright (c) 2026 AEGIS Ultimate Security & Quantum Research Team`
             </div>
           </div>
           <div className="flex items-center gap-3 shrink-0">
+            <a
+              href="https://github.com/piyyy314/VSAT-Blue-Team-Toolkit"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-2 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-mono font-semibold flex items-center gap-1.5 border border-slate-600 transition-colors"
+            >
+              <ExternalLink className="w-3.5 h-3.5 text-blue-400" />
+              <span>Open on GitHub</span>
+            </a>
             <ExportToolbar payload={exportPayload} buttonLabel="Export Repo Data" />
           </div>
         </div>
+
 
         {/* Live Badges Preview Row */}
         <div className="mt-6 pt-6 border-t border-slate-700/50">

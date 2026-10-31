@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-The following versions of AEGIS Ultimate receive active security updates and PQC cryptographic patches:
+The following versions of VSAT Blue Team Toolkit receive active security updates and PQC cryptographic patches:
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -12,12 +12,12 @@ The following versions of AEGIS Ultimate receive active security updates and PQC
 
 ## Reporting a Vulnerability
 
-We take the security of AEGIS Ultimate Security & Quantum Oncology Engine very seriously. If you suspect you have found a security vulnerability, side-channel leak, or cryptographic entropy flaw, please report it immediately.
+We take the security of VSAT Blue Team Toolkit & Quantum Oncology Engine very seriously. If you suspect you have found a security vulnerability, side-channel leak, or cryptographic entropy flaw, please report it immediately.
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, please report security issues by sending an email to:
-`security@aegis-ultimate.io` or `baalbek.313@gmail.com`.
+Instead, please report security issues via [GitHub Security Advisories](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit/security/advisories) or by sending an email to:
+`baalbek.313@gmail.com`.
 
 ### What to include in your report:
 - Description of the vulnerability and its potential impact
@@ -29,3 +29,4 @@ Instead, please report security issues by sending an email to:
 - **Acknowledgment**: Within 12 hours
 - **Triage & Validation**: Within 24 hours
 - **Patch Release**: Within 72 hours for Critical/High vulnerabilities
+

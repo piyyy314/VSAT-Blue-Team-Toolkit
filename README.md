@@ -1,13 +1,13 @@
 <div align="center">
 
-# 🛡️ AEGIS ULTIMATE SECURITY & QUANTUM ONCOLOGY ENGINE
+# 🛡️ VSAT BLUE TEAM TOOLKIT & QUANTUM ONCOLOGY ENGINE
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com)
-[![Quantum Security](https://img.shields.io/badge/pqc-ML--KEM--768%20%7C%20ML--DSA--65-8A2BE2?style=for-the-badge&logo=quantum)](https://github.com)
-[![Security Grade](https://img.shields.io/badge/security%20audit-A%2B-00C853?style=for-the-badge&logo=shield)](https://github.com)
-[![Zero Trust](https://img.shields.io/badge/zero%20trust-enforced-blue?style=for-the-badge)](https://github.com)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/piyyy314/VSAT-Blue-Team-Toolkit/ci.yml?style=for-the-badge&logo=github-actions)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit/actions)
+[![Quantum Security](https://img.shields.io/badge/pqc-ML--KEM--768%20%7C%20ML--DSA--65-8A2BE2?style=for-the-badge&logo=quantum)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit)
+[![Security Grade](https://img.shields.io/badge/security%20audit-A%2B-00C853?style=for-the-badge&logo=shield)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit)
+[![Zero Trust](https://img.shields.io/badge/zero%20trust-enforced-blue?style=for-the-badge)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit)
 [![License](https://img.shields.io/badge/license-MIT-orange?style=for-the-badge)](LICENSE)
-[![Live Telemetry](https://img.shields.io/badge/live%20telemetry-active-red?style=for-the-badge&logo=prometheus)](https://github.com)
+[![Live Telemetry](https://img.shields.io/badge/live%20telemetry-active-red?style=for-the-badge&logo=prometheus)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit)
 
 **Next-Generation Offensive Security, Defensive Countermeasures, PQC Cryptography, and Quantum-Assisted Cancer Therapeutics Research Platform**
 
@@ -17,11 +17,11 @@
 
 ## 📋 Executive Overview
 
-**AEGIS Ultimate Security** is an enterprise-grade cybersecurity suite and quantum biology research workbench. Built for red teams, blue teams, security engineers, and computational oncologists, AEGIS combines post-quantum cryptography (PQC NIST FIPS 203/204/205), zero-day breach detection, self-healing counter-offensives, automated API fuzzing, and VQE-powered quantum molecular simulations for targeted cancer drug discovery.
+**VSAT Blue Team Toolkit** is an enterprise-grade cybersecurity suite and quantum biology research workbench. Built for red teams, blue teams, security engineers, and computational oncologists, VSAT combines post-quantum cryptography (PQC NIST FIPS 203/204/205), zero-day breach detection, self-healing counter-offensives, automated API fuzzing, and VQE-powered quantum molecular simulations for targeted cancer drug discovery.
 
 ```
                   +----------------------------------------------+
-                  |    AEGIS ULTIMATE CYBERSECURITY ENGINE       |
+                  |    VSAT BLUE TEAM TOOLKIT SECURITY ENGINE    |
                   +----------------------------------------------+
                                          |
      +-------------------+---------------+---------------+-------------------+
@@ -62,8 +62,8 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/aegis-cybersecurity/aegis-ultimate.git
-cd aegis-ultimate
+git clone https://github.com/piyyy314/VSAT-Blue-Team-Toolkit.git
+cd VSAT-Blue-Team-Toolkit
 
 # 2. Install dependencies
 npm install
@@ -100,12 +100,14 @@ npm run build
 │   └── SECURITY.md            # Security Disclosure & Vulnerability Policy
 ├── src/
 │   ├── components/            # UI Modules & Interactive Components
+│   │   ├── ExportToolbar.tsx  # PDF, Excel, Doc, CSV, JSON Exporters
+│   │   └── GitHubRepoModule.tsx # Live GitHub Repository & Badges Viewer
 │   ├── utils/
-│   │   └── exportUtils.ts     # PDF, Excel, Doc, CSV, JSON Export Engines
-│   ├── App.tsx                # Master Aegis Control Hub & Tab Router
+│   │   └── exportUtils.ts     # Multi-format Report Exporter
+│   ├── App.tsx                # Master Control Hub & Module Router
 │   ├── index.css              # Tailwind Styling
-│   └── main.tsx               # Entry Point
-├── index.html                 # App HTML Wrapper & SEO Meta
+│   └── main.tsx               # Application Entry Point
+├── index.html                 # App HTML Entry & Meta Specifications
 ├── LICENSE                    # MIT License
 ├── package.json               # Node Package Dependencies
 └── README.md                  # Project Documentation
@@ -115,7 +117,7 @@ npm run build
 
 ## 🔒 Security Disclosure
 
-If you discover a security vulnerability within AEGIS Ultimate, please submit a report according to our [SECURITY.md](.github/SECURITY.md). All security disclosures are processed within 24 hours.
+If you discover a security vulnerability within VSAT Blue Team Toolkit, please submit a report according to our [SECURITY.md](.github/SECURITY.md). All security disclosures are processed within 24 hours.
 
 ---
 
@@ -124,5 +126,6 @@ If you discover a security vulnerability within AEGIS Ultimate, please submit a 
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more information.
 
 <div align="center">
-  <sub>Built with precision by the AEGIS Ultimate Security & Quantum Research Team</sub>
+  <sub>Built with precision by piyyy314 & the VSAT Blue Team Toolkit Team</sub>
 </div>
+
