@@ -1,5 +1,3 @@
-<div align="center">
-
 # ⛨ VSAT // BLUE-TEAM ENGINEERING TOOLKIT
 
 **SATCOM DEFENSE CONCEPTS · PQC EXPERIMENTS · SECURITY RESEARCH**
@@ -14,7 +12,6 @@
 
 **Assurance boundary:** CI runs typecheck and build; the current dependency audit step is explicitly non-blocking. No A+ security grade, zero-vulnerability guarantee, enforced zero-trust control, or live-telemetry guarantee is asserted by these badges.
 
-</div>
 
 ---
 
