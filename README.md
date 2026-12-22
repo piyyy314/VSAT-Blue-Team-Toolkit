@@ -1,15 +1,20 @@
 <div align="center">
 
-# 🛡️ VSAT BLUE TEAM TOOLKIT & QUANTUM ONCOLOGY ENGINE
+# ⛨ VSAT // BLUE-TEAM ENGINEERING TOOLKIT
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/piyyy314/VSAT-Blue-Team-Toolkit/ci.yml?style=for-the-badge&logo=github-actions)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit/actions)
-[![Quantum Security](https://img.shields.io/badge/pqc-ML--KEM--768%20%7C%20ML--DSA--65-8A2BE2?style=for-the-badge&logo=quantum)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit)
-[![Security Grade](https://img.shields.io/badge/security%20audit-A%2B-00C853?style=for-the-badge&logo=shield)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit)
-[![Zero Trust](https://img.shields.io/badge/zero%20trust-enforced-blue?style=for-the-badge)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit)
-[![License](https://img.shields.io/badge/license-MIT-orange?style=for-the-badge)](LICENSE)
-[![Live Telemetry](https://img.shields.io/badge/live%20telemetry-active-red?style=for-the-badge&logo=prometheus)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit)
+**SATCOM DEFENSE CONCEPTS · PQC EXPERIMENTS · SECURITY RESEARCH**
 
-**Next-Generation Offensive Security, Defensive Countermeasures, PQC Cryptography, and Quantum-Assisted Cancer Therapeutics Research Platform**
+[![CI](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/VSAT-Blue-Team-Toolkit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![Node.js 20](https://img.shields.io/badge/Node.js-20-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-verified%20dependency-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+
+*A research-oriented blue-team workspace for SATCOM security concepts, defensive analysis, PQC experiments, and experimental data visualization.*
+
+**Assurance boundary:** CI runs typecheck and build; the current dependency audit step is explicitly non-blocking. No A+ security grade, zero-vulnerability guarantee, enforced zero-trust control, or live-telemetry guarantee is asserted by these badges.
+
+</div>
 
 ---
 
