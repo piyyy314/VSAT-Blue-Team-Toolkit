@@ -15,11 +15,10 @@
 
 ---
 
-</div>
 
 ## 📋 Executive Overview
 
-**VSAT Blue Team Toolkit** is an enterprise-grade cybersecurity suite and quantum biology research workbench. Built for red teams, blue teams, security engineers, and computational oncologists, VSAT combines post-quantum cryptography (PQC NIST FIPS 203/204/205), zero-day breach detection, self-healing counter-offensives, automated API fuzzing, and VQE-powered quantum molecular simulations for targeted cancer drug discovery.
+**VSAT Blue Team Toolkit** is a research prototype and visualization workbench for SATCOM security concepts, post-quantum cryptography experiments, and quantum-biology simulations. Panels are demonstrations and simulations unless explicitly connected to a live, authorized data source; they do not establish FIPS 203/204/205 implementation or validation, zero-day detection, or clinical/research results.
 
 ```
                   +----------------------------------------------+
@@ -39,17 +38,17 @@
 ## ⚡ Key Capabilities
 
 ### 🛡️ Defensive & Offensive Cybersecurity
-- **Quantum-Safe Key Generator**: Synthesizes NIST FIPS-compliant post-quantum keypairs (`ML-KEM-512`, `ML-KEM-768`, `ML-KEM-1024`, `ML-DSA-65`, `SLH-DSA`). Includes continuous entropy pool monitoring and auto-re-seeding fallback.
-- **TLS 1.3 & Side-Channel Scanner**: Audits web endpoints for RSA/ECC migration readiness, timing leakage, and hybrid PQC handshake capability.
+- **Post-Quantum Key Concepts**: UI simulation of ML-KEM/ML-DSA/SLH-DSA concepts. No PQC library is in `package.json`; this does not generate FIPS-compliant keypairs.
+- **TLS & Side-Channel Concepts**: Demonstration views for RSA/ECC migration readiness and timing-leakage concepts; not a validated endpoint scanner.
 - **Software Bill of Materials (SBOM) Inspector**: Generates CycloneDX and SPDX manifests to identify supply chain vulnerabilities (CVEs) in third-party dependencies.
-- **Autonomous API Fuzzer**: Discovers rate-limit bypasses, auth flaws, SQL injection vectors, and endpoint leakages under high throughput.
-- **Red-Team Penetration Suite**: Conducts automated credential stuffing simulation, privilege escalation checks, and memory corruption detection.
-- **Aegis Self-Healing Defense**: Deploys active counter-offensive honeypots, automated isolate-and-remediate state recovery, and memory sandbox defense.
+- **API Fuzzing Concepts**: Simulated fuzzing workflows for education and design review; only run active tests against systems you own or are authorized to test.
+- **Red-Team Simulations**: Simulated scenarios only; no credential stuffing or exploitation is performed by this UI.
+- **Self-Healing Concepts**: Demonstration of honeypot/isolation concepts; no active counter-offensive capability is deployed.
 
 ### 🧬 Quantum-Assisted Cancer Research (Quantum Oncology)
-- **4096-Qubit Hamiltonian Solver**: Simulates protein folding kinetics and ligand-binding affinities for mutated targets (`TP53_MUT`, `EGFR_EXON20`, `KRAS_G12D`).
-- **Variational Quantum Eigensolver (VQE)**: Runs lattice energy minimization algorithms over candidate molecular libraries ($10^{12}$ compounds).
-- **In-Silico Toxicity & Viability Scoring**: Evaluates candidate binding affinity, therapeutic index, and predicted cytotoxicity in real-time.
+- **Hamiltonian Solver Simulation**: Browser-side simulation of protein-folding/ligand-binding concepts for mutated targets (`TP53_MUT`, `EGFR_EXON20`, `KRAS_G12D`); not a 4096-qubit quantum computer.
+- **Variational Quantum Eigensolver (VQE) Concepts**: Simulated lattice-energy minimization views; no $10^{12}$-compound screening is performed.
+- **In-Silico Scoring Concepts**: Demonstration scoring views; not validated toxicity, viability, or therapeutic predictions.
 
 ### 📊 Comprehensive Report & Export Pipeline
 - Export operational data and audit findings to **PDF**, **Excel (.xlsx)**, **Document (.md/.doc)**, **CSV**, and **JSON** with 1-click.
@@ -79,47 +78,20 @@ npm run build
 
 ---
 
-## 🛡️ Live Badges & Status Controls
+## Status
 
-| Feature Area | Standard / Protocol | Live Status | Security Rating |
-| :--- | :--- | :--- | :--- |
-| **Key Exchange** | NIST FIPS 203 (ML-KEM-768) | `OPERATIONAL` | `100% PQC Ready` |
-| **Digital Signatures** | NIST FIPS 204 (ML-DSA-65) | `OPERATIONAL` | `Level 3 Quantum` |
-| **Breach Detection** | Quantum Anomaly + Memory Sandbox | `ACTIVE` | `Zero-Day Guarded` |
-| **Entropy Generator** | TRNG + Quantum Superposition Fallback | `RE-SEEDED` | `High Entropy` |
-| **Quantum Oncology** | VQE 4096-Qubit Simulator | `READY` | `3 Candidates Found` |
-
----
-
-## 📁 Repository Architecture
-
-```
-.
-├── .github/
-│   ├── workflows/
-│   │   └── ci.yml             # GitHub Actions CI/CD Pipeline
-│   ├── CONTRIBUTING.md        # Contribution & Code of Conduct
-│   └── SECURITY.md            # Security Disclosure & Vulnerability Policy
-├── src/
-│   ├── components/            # UI Modules & Interactive Components
-│   │   ├── ExportToolbar.tsx  # PDF, Excel, Doc, CSV, JSON Exporters
-│   │   └── GitHubRepoModule.tsx # Live GitHub Repository & Badges Viewer
-│   ├── utils/
-│   │   └── exportUtils.ts     # Multi-format Report Exporter
-│   ├── App.tsx                # Master Control Hub & Module Router
-│   ├── index.css              # Tailwind Styling
-│   └── main.tsx               # Application Entry Point
-├── index.html                 # App HTML Entry & Meta Specifications
-├── LICENSE                    # MIT License
-├── package.json               # Node Package Dependencies
-└── README.md                  # Project Documentation
-```
+| Area | Current state |
+| :--- | :--- |
+| Key exchange / signatures | PQC concepts simulated in the UI; no ML-KEM/ML-DSA implementation or FIPS validation |
+| Breach detection | Demonstration views; no zero-day detection guarantee |
+| Entropy | Browser/demo values only; no TRNG or quantum-superposition source |
+| Quantum oncology | Simulation only; no validated candidates |
 
 ---
 
 ## 🔒 Security Disclosure
 
-If you discover a security vulnerability within VSAT Blue Team Toolkit, please submit a report according to our [SECURITY.md](.github/SECURITY.md). All security disclosures are processed within 24 hours.
+If you discover a security vulnerability within VSAT Blue Team Toolkit, please submit a report according to our [SECURITY.md](.github/SECURITY.md). No response-time guarantee is made.
 
 ---
 
@@ -130,4 +102,3 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more informa
 <div align="center">
   <sub>Built with precision by piyyy314 & the VSAT Blue Team Toolkit Team</sub>
 </div>
-
